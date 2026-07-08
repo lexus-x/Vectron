@@ -1,5 +1,5 @@
 # ⚡ Vectron
-
+ 
 **SIMD-accelerated vector similarity search with HNSW index and Product Quantization.**
 
 > A from-scratch implementation of the algorithms behind Milvus, Qdrant, and Faiss. HNSW graph index for approximate nearest neighbor search, Product Quantization for 32× vector compression, and SIMD-optimized distance metrics via NumPy/BLAS.
